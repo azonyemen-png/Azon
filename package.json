@@ -1,0 +1,18 @@
+{
+  "name": "a-zon-scraper-api",
+  "version": "1.0.0",
+  "description": "Headless browser scraper API for A-ZON YEMEN",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "puppeteer": "^22.0.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
